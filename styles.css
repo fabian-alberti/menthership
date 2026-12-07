@@ -132,6 +132,13 @@ h3 { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
 .apply-arrow { margin-top: 20px; font-size: 24px; color: var(--red); transition: transform .15s; }
 .apply-option:hover .apply-arrow { transform: translateX(6px); }
 .apply .note { color: #fff; }
+.apply-option.is-active { box-shadow: inset 0 -6px 0 var(--ink); }
+.apply-form { margin-top: 16px; background: var(--bg); color: var(--ink); scroll-margin-top: 80px; }
+.apply-form-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 24px; flex-wrap: wrap; padding: 20px 32px; border-bottom: 1px solid var(--rule); }
+.apply-form-head h3 { font-family: var(--serif); font-size: 24px; font-weight: 400; margin: 0; }
+.apply-form-head a { font-size: 15px; }
+.apply-form-head a:hover { color: var(--red); }
+.apply-form iframe { display: block; width: 100%; height: 820px; max-height: 85vh; border: 0; }
 
 /* Footer */
 .footer { padding: 48px 0 32px; }
@@ -176,6 +183,7 @@ h3 { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
   .cities { grid-template-columns: 1fr; margin-top: 48px; }
   .cols, .apply-options, .steps { grid-template-columns: 1fr; }
   .cols { gap: 32px; }
+  .apply-form-head { padding: 16px; }
   .steps li::before { font-size: 44px; }
   .formats div { grid-template-columns: 1fr; gap: 4px; }
 }
