@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -29,7 +29,7 @@
       <a href="#mentors">Mentors</a>
       <a href="#talks">Talks</a>
       <a href="#faq">FAQ</a>
-      <a href="#apply" class="nav-apply">Apply</a>
+      <a href="#apply" class="btn btn-small">Apply</a>
     </nav>
   </div>
 </header>
@@ -37,13 +37,13 @@
 <main id="top">
 
   <section class="intro">
-    <div class="wrap">
-      <h1>Mentoring for women studying in Kazakhstan, by women working in Switzerland.</h1>
-      <div class="intro-body">
-        <p>mentHERship is a project from the Best Talents Programme at the University of St.&nbsp;Gallen. Each student is paired with one mentor, a PhD researcher or professional based in Switzerland. They meet online once or twice a month over one academic year.</p>
-        <p class="intro-links">
-          <a href="#mentees" class="link-arrow">For students</a>
-          <a href="#mentors" class="link-arrow">For mentors</a>
+    <div class="wrap intro-grid">
+      <div>
+        <h1>Mentoring for women studying in Kazakhstan, by women working in Switzerland.</h1>
+        <p class="intro-text">mentHERship is a project from the Best Talents Programme at the University of St.&nbsp;Gallen. Each student is paired with one mentor, a PhD researcher or professional based in Switzerland. They meet online once or twice a month over one academic year.</p>
+        <p class="intro-actions">
+          <a href="#mentees" class="btn">I'm a student</a>
+          <a href="#mentors" class="btn btn-ghost">I'd like to mentor</a>
         </p>
         <div class="intro-partners">
           <img src="assets/logo-hsg-talents.png" alt="HSG Talents" class="fp-talents">
@@ -51,15 +51,8 @@
           <img src="assets/logo-unisg.png" alt="University of St. Gallen" class="fp-unisg">
         </div>
       </div>
-    </div>
-    <div class="wrap photo-pair">
-      <figure>
-        <img src="https://images.unsplash.com/photo-1659651117607-d2b397cf100f?w=1200&h=760&fit=crop&auto=format&q=75" alt="Almaty with the Tian Shan mountains behind the city">
-        <figcaption>Almaty</figcaption>
-      </figure>
-      <figure>
-        <img src="https://images.unsplash.com/photo-1515488764276-beab7607c1e6?w=1200&h=760&fit=crop&auto=format&q=75" alt="Zürich old town along the Limmat river">
-        <figcaption>Zürich</figcaption>
+      <figure class="intro-photo">
+        <img src="https://images.unsplash.com/photo-1587614203976-365c74645e83?w=900&h=1100&fit=crop&auto=format&q=75" alt="Two women talking, one of them taking notes">
       </figure>
     </div>
   </section>
@@ -67,11 +60,11 @@
   <section class="glance" aria-label="The programme at a glance">
     <div class="wrap">
       <dl class="facts">
-        <div><dt>Format</dt><dd>One mentor, one mentee, online video calls</dd></div>
-        <div><dt>Rhythm</dt><dd>1 or 2 sessions a month, about an hour each</dd></div>
+        <div><dt>Format</dt><dd>One mentor, one mentee</dd></div>
+        <div><dt>Rhythm</dt><dd>1 or 2 calls a month</dd></div>
         <div><dt>Duration</dt><dd>One academic year</dd></div>
         <div><dt>Language</dt><dd>English</dd></div>
-        <div><dt>Cost</dt><dd>Free. Everyone involved volunteers.</dd></div>
+        <div><dt>Cost</dt><dd>Free</dd></div>
       </dl>
     </div>
   </section>
@@ -80,82 +73,108 @@
     <div class="wrap split">
       <h2>Why we started it</h2>
       <div class="prose">
-        <p>Choosing between a PhD and a job, applying for a master's abroad, preparing for a first interview at an international company: these decisions are easier with someone who has made them before. Many students don't have that person in their network yet.</p>
-        <p>We are a team from the Best Talents Programme at the University of St.&nbsp;Gallen. With mentHERship we want to connect women studying in Kazakhstan with women in Switzerland who are a few steps further along and happy to share what they have learned, including the detours.</p>
+        <p class="prose-big">Choosing between a PhD and a job, applying for a master's abroad, preparing for a first interview at an international company: these decisions are easier with someone who has made them before.</p>
+        <p>Many students don't have that person in their network yet. We are a team from the Best Talents Programme at the University of St.&nbsp;Gallen, and with mentHERship we connect women studying in Kazakhstan with women in Switzerland who are a few steps further along and happy to share what they have learned, including the detours.</p>
       </div>
+    </div>
+    <div class="wrap cities">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1659651117607-d2b397cf100f?w=1200&h=760&fit=crop&auto=format&q=75" alt="Almaty with the Tian Shan mountains behind the city" loading="lazy">
+        <figcaption><strong>Almaty</strong> Kazakhstan</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1515488764276-beab7607c1e6?w=1200&h=760&fit=crop&auto=format&q=75" alt="Zürich old town along the Limmat river" loading="lazy">
+        <figcaption><strong>Zürich</strong> Switzerland</figcaption>
+      </figure>
+      <p class="cities-note">Around 5,000 kilometres and three to four hours apart. A lunch break in Zürich is late afternoon in Almaty, which is when most calls will happen.</p>
     </div>
   </section>
 
-  <section id="mentees" class="section">
-    <div class="wrap split">
-      <h2>For students in Kazakhstan</h2>
-      <div class="cols">
-        <div>
-          <h3>What you can expect</h3>
-          <ul class="list">
-            <li>A mentor chosen for your field and your goals</li>
-            <li>Honest advice on studies, research, internships and first jobs</li>
-            <li>Feedback on your CV, motivation letters and interview preparation, also for programmes abroad</li>
-            <li>Access to our online talks with guests from politics, research and business</li>
-          </ul>
+  <section id="mentees" class="section tint">
+    <div class="wrap side">
+      <div class="side-head">
+        <h2>For students in Kazakhstan</h2>
+        <img src="https://images.unsplash.com/photo-1711763560415-17e4d2341f78?w=800&h=640&fit=crop&auto=format&q=75" alt="A student reading in a library" loading="lazy">
+      </div>
+      <div>
+        <div class="cols">
+          <div>
+            <h3>What you can expect</h3>
+            <ul class="list">
+              <li>A mentor chosen for your field and your goals</li>
+              <li>Honest advice on studies, research, internships and first jobs</li>
+              <li>Feedback on your CV, motivation letters and interview preparation, also for programmes abroad</li>
+              <li>Access to our online talks with guests from politics, research and business</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Who can apply</h3>
+            <ul class="list">
+              <li>Women enrolled at a university in Kazakhstan, Bachelor or Master</li>
+              <li>Any field of study</li>
+              <li>Conversational English</li>
+              <li>Time for 1 or 2 calls a month throughout the year</li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <h3>Who can apply</h3>
-          <ul class="list">
-            <li>Women enrolled at a university in Kazakhstan, Bachelor or Master</li>
-            <li>Any field of study</li>
-            <li>Conversational English</li>
-            <li>Time for 1 or 2 calls a month throughout the year</li>
-          </ul>
-        </div>
+        <p class="side-action"><a href="#apply" class="btn">Apply as a mentee</a></p>
       </div>
     </div>
   </section>
 
   <section id="mentors" class="section">
-    <div class="wrap split">
-      <h2>For mentors in Switzerland</h2>
-      <div class="cols">
-        <div>
-          <h3>Who we are looking for</h3>
-          <ul class="list">
-            <li>Women who are PhD candidates, postdocs or professionals with at least a Master's degree</li>
-            <li>Based in Switzerland, or closely connected to Swiss academia or business</li>
-            <li>About 1 to 2 hours a month, online</li>
-            <li>Interest in other cultures and openness about your own path</li>
-          </ul>
+    <div class="wrap side">
+      <div class="side-head">
+        <h2>For mentors in Switzerland</h2>
+        <img src="https://images.unsplash.com/photo-1573496546038-82f9c39f6365?w=800&h=640&fit=crop&auto=format&q=75" alt="Two women in conversation by a window" loading="lazy">
+      </div>
+      <div>
+        <div class="cols">
+          <div>
+            <h3>Who we are looking for</h3>
+            <ul class="list">
+              <li>Women who are PhD candidates, postdocs or professionals with at least a Master's degree</li>
+              <li>Based in Switzerland, or closely connected to Swiss academia or business</li>
+              <li>About 1 to 2 hours a month, online</li>
+              <li>Interest in other cultures and openness about your own path</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What you get</h3>
+            <ul class="list">
+              <li>A short onboarding before your first call</li>
+              <li>Contact with the other mentors in your cohort</li>
+              <li>Practice in mentoring across cultures</li>
+              <li>A look into student life and careers in Central Asia</li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <h3>What you get</h3>
-          <ul class="list">
-            <li>A short onboarding before your first call</li>
-            <li>Contact with the other mentors in your cohort</li>
-            <li>Practice in mentoring across cultures</li>
-            <li>A look into student life and careers in Central Asia</li>
-          </ul>
-        </div>
+        <p class="side-action"><a href="#apply" class="btn">Apply as a mentor</a></p>
       </div>
     </div>
   </section>
 
-  <section id="how" class="section">
-    <div class="wrap split">
+  <section id="how" class="section dark">
+    <div class="wrap">
       <h2>How the year runs</h2>
-      <ol class="timeline">
-        <li><span>Application</span><p>Students and mentors apply through a short online form.</p></li>
-        <li><span>Matching</span><p>We pair people by field, goals and availability, and introduce each pair by email.</p></li>
-        <li><span>Kick-off</span><p>A joint online session for everyone, with practical tips for the first calls.</p></li>
-        <li><span>Sessions</span><p>Each pair meets once or twice a month at times that suit both.</p></li>
-        <li><span>Closing</span><p>A final online meeting to look back on the year.</p></li>
+      <ol class="steps">
+        <li><h3>Application</h3><p>Students and mentors apply through a short online form.</p></li>
+        <li><h3>Matching</h3><p>We pair people by field, goals and availability, and introduce each pair by email.</p></li>
+        <li><h3>Kick-off</h3><p>A joint online session for everyone, with practical tips for the first calls.</p></li>
+        <li><h3>Sessions</h3><p>Each pair meets once or twice a month at times that suit both.</p></li>
+        <li><h3>Closing</h3><p>A final online meeting to look back on the year.</p></li>
       </ol>
     </div>
   </section>
 
   <section id="talks" class="section">
-    <div class="wrap split">
-      <h2>Talks</h2>
+    <div class="wrap side">
+      <div class="side-head">
+        <h2>Talks</h2>
+        <img src="https://images.unsplash.com/photo-1715610258704-e8f9f5710fe0?w=800&h=640&fit=crop&auto=format&q=75" alt="A woman speaking to an audience" loading="lazy">
+      </div>
       <div>
-        <p class="prose-lead">Alongside the mentoring we organise online talks with women from politics, research and business. They are open to all mentees and mentors.</p>
+        <p class="prose-big">Alongside the mentoring we organise online talks with women from politics, research and business. They are open to all mentees and mentors.</p>
         <dl class="formats">
           <div><dt>Career talks</dt><dd>A guest talks about her path, setbacks included, followed by questions from the audience.</dd></div>
           <div><dt>Panels</dt><dd>Two or three guests on one topic, such as doing a PhD, founding a company or working in public policy.</dd></div>
@@ -166,7 +185,7 @@
     </div>
   </section>
 
-  <section id="faq" class="section">
+  <section id="faq" class="section tint">
     <div class="wrap split">
       <h2>Questions</h2>
       <div class="faq">
@@ -199,21 +218,21 @@
   </section>
 
   <section id="apply" class="section apply">
-    <div class="wrap split">
+    <div class="wrap">
       <h2>Apply</h2>
-      <div>
-        <div class="apply-options">
-          <a class="apply-option" data-form="mentee" href="#" target="_blank" rel="noopener">
-            <span class="apply-who">Students in Kazakhstan</span>
-            <span class="apply-what">Apply as a mentee <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="apply-option" data-form="mentor" href="#" target="_blank" rel="noopener">
-            <span class="apply-who">Women in Switzerland</span>
-            <span class="apply-what">Apply as a mentor <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-        <p class="note" id="apply-note" hidden>Applications open soon. Check back shortly or write to us.</p>
+      <div class="apply-options">
+        <a class="apply-option" data-form="mentee" href="#" target="_blank" rel="noopener">
+          <span class="apply-who">Students in Kazakhstan</span>
+          <span class="apply-what">Apply as a mentee</span>
+          <span class="apply-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="apply-option" data-form="mentor" href="#" target="_blank" rel="noopener">
+          <span class="apply-who">Women in Switzerland</span>
+          <span class="apply-what">Apply as a mentor</span>
+          <span class="apply-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
+      <p class="note" id="apply-note" hidden>Applications open soon. Check back shortly or write to us.</p>
     </div>
   </section>
 
