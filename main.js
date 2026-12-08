@@ -4,7 +4,7 @@
 const CONFIG = {
   menteeFormUrl: "",
   mentorFormUrl: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=WS4mp1YbWk-kEm8HGB9I7oSYHWHEbu9Htunw7Go_TCJURUZHREgwNlBVMDRPSkk3TkpNM1RMWlZYMi4u&embed=true",
-  contactEmail: "",    // e.g. hello@yourdomain.ch
+  contactEmail: "menthershiphsg@gmail.com",
 };
 // --------------------------------------------------------
 
@@ -48,7 +48,10 @@ document.querySelectorAll('a[href^="#apply-"]').forEach((el) => {
 if (location.hash.startsWith("#apply-")) openForm(location.hash.slice("#apply-".length));
 
 const contact = document.getElementById("contact-link");
-if (CONFIG.contactEmail) contact.href = "mailto:" + CONFIG.contactEmail;
+if (CONFIG.contactEmail) {
+  contact.href = "mailto:" + CONFIG.contactEmail;
+  contact.textContent = CONFIG.contactEmail;
+}
 else document.getElementById("contact").remove();
 
 document.getElementById("year").textContent = new Date().getFullYear();
