@@ -2,7 +2,7 @@
 // Form links are the embed addresses: in Microsoft Forms choose Share → Embed
 // and copy the address inside src="…".
 const CONFIG = {
-  menteeFormUrl: "",
+  menteeFormUrl: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=WS4mp1YbWk-kEm8HGB9I7loWz9dudwJHuEXtZEHSQ35UM1E1NEYzM0JYVUxOTkYzVFhJVUgwVlZMNy4u&embed=true",
   mentorFormUrl: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=WS4mp1YbWk-kEm8HGB9I7oSYHWHEbu9Htunw7Go_TCJURUZHREgwNlBVMDRPSkk3TkpNM1RMWlZYMi4u&embed=true",
   contactEmail: "menthershiphsg@gmail.com",
 };
